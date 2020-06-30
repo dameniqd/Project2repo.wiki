@@ -1,4 +1,4 @@
-![ERD](https://github.com/dameniqd/Project2repo/blob/master/Project2ERD.png)
+![ERD](https://github.com/dameniqd/Project2repo/blob/master/Project2ERD%20(1).png)
 ***
 # Custom Objects
 * Ingredient__c
